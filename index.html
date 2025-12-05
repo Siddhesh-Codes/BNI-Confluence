@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BNI CONFLUENCE 2026</title>
     
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+    
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,13 +117,15 @@
                 <!-- Main Title Card with Video -->
                 <div class="lg:col-span-8 bg-bni-gray rounded-4xl p-8 md:p-12 flex flex-col justify-between min-h-[500px] relative overflow-hidden group bento-card">
                     <!-- Video Background -->
-                    <div class="absolute inset-0 w-full h-full overflow-hidden rounded-4xl z-0 pointer-events-none">
+                    <div class="absolute inset-0 w-full h-full overflow-hidden rounded-4xl z-0 pointer-events-none" style="background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);">
                         <iframe 
-                           src="https://player.vimeo.com/video/1130984906?badge=0&autopause=0&player_id=0&app_id=58479&loop=1&background=1&autoplay=1&muted=1&quality=1080p" 
+                           src="https://player.vimeo.com/video/1130984906?badge=0&autopause=0&player_id=0&app_id=58479&loop=1&background=1&autoplay=1&muted=1&quality=auto&dnt=1" 
                            class="absolute top-1/2 left-1/2 w-[177.77vh] min-w-full min-h-full h-[56.25vw] -translate-x-1/2 -translate-y-1/2 scale-125 pointer-events-none"
                            title="Confluence Drone Shot"
-                           allow="autoplay; fullscreen"
-                           frameborder="0">
+                           allow="autoplay; fullscreen; picture-in-picture"
+                           allowfullscreen
+                           frameborder="0"
+                           loading="lazy">
                         </iframe>
                         <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/30 z-10"></div>
                     </div>
